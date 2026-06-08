@@ -1,0 +1,14 @@
+{
+  "name": "@bunin/prisma-pg-crossdb-example-basic",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "pxdb:plan": "pxdb plan",
+    "pxdb:build": "pxdb build",
+    "pxdb:generate": "pxdb generate"
+  },
+  "devDependencies": {
+    "@bunin/prisma-pg-crossdb": "workspace:*",
+    "prisma": ">=6.7.0"
+  }
+}

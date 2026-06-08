@@ -1,0 +1,14 @@
+{
+  "tasks": {
+    "build": "bun run build",
+    "typecheck": "bun run typecheck",
+    "test": "bun run test",
+    "lint": "bun run lint",
+    "docs:build": "bun run docs:build",
+    "docs:dev": "bun run docs:dev",
+    "docs:typecheck": "bun run docs:typecheck",
+    "pack:all": "bun run pack:all",
+    "publish:all:dry-run": "bun run publish:all:dry-run",
+    "release:check": "bun run release:check"
+  }
+}

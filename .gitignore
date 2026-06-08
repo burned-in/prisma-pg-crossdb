@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+.pnp.*
+
+# Build output
+dist/
+packages/*/dist/
+apps/docs-site/dist/
+*.tsbuildinfo
+
+# Test and coverage output
+coverage/
+.nyc_output/
+
+# Package artifacts
+*.tgz
+.npm-publish-stage/
+.npm-pack/*
+!.npm-pack/.gitkeep
+
+# Local caches / state
+.cache/*
+!.cache/.gitkeep
+.vite/
+.omx/
+prisma/.crossdb/
+examples/**/prisma/.crossdb/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/

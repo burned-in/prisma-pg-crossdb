@@ -1,0 +1,21 @@
+{
+  "name": "@bunin/prisma-pg-crossdb-docs-site",
+  "private": true,
+  "author": "bunin contributors",
+  "homepage": "https://pxdb.bunin.app/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/burned-in/prisma-pg-crossdb.git",
+    "directory": "apps/docs-site"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "bun src/build.ts",
+    "dev": "bun src/dev-server.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "preview": "bun src/dev-server.ts"
+  },
+  "dependencies": {
+    "three": "^0.184.0"
+  }
+}

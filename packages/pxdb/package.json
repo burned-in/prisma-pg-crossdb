@@ -1,0 +1,65 @@
+{
+  "name": "@bunin/prisma-pg-crossdb",
+  "version": "1.0.0",
+  "description": "PostgreSQL-only Prisma CrossDB helper using postgres_fdw and built schema artifacts.",
+  "author": "bunin contributors",
+  "homepage": "https://pxdb.bunin.app/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/burned-in/prisma-pg-crossdb.git",
+    "directory": "packages/pxdb"
+  },
+  "type": "module",
+  "main": "./dist/cjs/index.cjs",
+  "module": "./dist/mjs/index.mjs",
+  "types": "./dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "import": "./dist/mjs/index.mjs",
+      "require": "./dist/cjs/index.cjs"
+    },
+    "./package-manager": {
+      "types": "./dist/src/package-manager.d.ts",
+      "import": "./dist/mjs/package-manager.mjs",
+      "require": "./dist/cjs/package-manager.cjs"
+    },
+    "./db/control-schema": {
+      "types": "./dist/src/db/control-schema.d.ts",
+      "import": "./dist/mjs/db/control-schema.mjs",
+      "require": "./dist/cjs/db/control-schema.cjs"
+    },
+    "./db/fdw": {
+      "types": "./dist/src/db/fdw.d.ts",
+      "import": "./dist/mjs/db/fdw.mjs",
+      "require": "./dist/cjs/db/fdw.cjs"
+    },
+    "./prisma/build": {
+      "types": "./dist/src/prisma/build.d.ts",
+      "import": "./dist/mjs/prisma/build.mjs",
+      "require": "./dist/cjs/prisma/build.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "pxdb": "./dist/bin/pxdb.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {},
+  "peerDependencies": {
+    "prisma": ">=6.7.0"
+  },
+  "peerDependenciesMeta": {
+    "prisma": {
+      "optional": true
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "license": "MIT"
+}
